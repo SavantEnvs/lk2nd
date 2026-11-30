@@ -1,0 +1,9 @@
+project: savantenvs/lk2nd
+target: partition
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/partition/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_partition
+    libfuzzer: true
+    timeout: 5

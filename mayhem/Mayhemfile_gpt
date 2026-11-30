@@ -1,0 +1,9 @@
+project: savantenvs/lk2nd
+target: gpt
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gpt/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_gpt
+    libfuzzer: true
+    timeout: 5

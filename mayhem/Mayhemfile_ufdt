@@ -1,0 +1,9 @@
+project: savantenvs/lk2nd
+target: ufdt
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ufdt/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_ufdt
+    libfuzzer: true
+    timeout: 5
