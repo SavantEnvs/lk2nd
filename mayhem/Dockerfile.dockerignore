@@ -1,0 +1,2 @@
+# build outputs never enter the image context
+mayhem/out

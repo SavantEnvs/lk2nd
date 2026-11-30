@@ -1,0 +1,9 @@
+project: savantenvs/lk2nd
+target: gzip
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gzip/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_gzip
+    libfuzzer: true
+    timeout: 5

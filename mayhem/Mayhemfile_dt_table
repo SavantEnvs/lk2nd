@@ -1,0 +1,9 @@
+project: savantenvs/lk2nd
+target: dt_table
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dt_table/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_dt_table
+    libfuzzer: true
+    timeout: 5

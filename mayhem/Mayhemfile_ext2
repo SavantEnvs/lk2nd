@@ -1,0 +1,9 @@
+project: savantenvs/lk2nd
+target: ext2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ext2/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_ext2
+    libfuzzer: true
+    timeout: 5
